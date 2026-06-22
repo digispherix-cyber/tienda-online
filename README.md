@@ -2,11 +2,11 @@
 
 Proyecto de tienda online desarrollado con Claude Code.
 
-## Descripcion
+## Descripción
 
-Este repositorio contiene el codigo fuente de una tienda online.
+Este repositorio contiene el código fuente de una tienda online.
 
-## Instalacion
+## Instalación
 
 1. Clona el repositorio
 2. Instala las dependencias
@@ -14,7 +14,7 @@ Este repositorio contiene el codigo fuente de una tienda online.
 
 ## Uso
 
-Proximamente se añadiran instrucciones de uso.
+Próximamente se añadirán instrucciones de uso.
 
 ## Contribuir
 
